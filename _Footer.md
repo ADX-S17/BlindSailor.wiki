@@ -1,4 +1,4 @@
-## How to connect to a RPi2 using your Debian computer and an RJ45 cable ?
+## How to connect to a RPi2 using a Linux device and a RJ45 cable ?
 
 First, you can learn more about "interfaces" tapping `man interfaces` in a terminal.
 You should also check your Ethernet interface's name using `ip addr` or `ifconfig` (very useful command, you might need to add "sudo" in front of it). It should be eth0, enp4s0f2 or something that starts with an "e"...
@@ -72,4 +72,4 @@ _"dhcp" stands for Dynamic Host Configuration Protocol, learn more online !_
 
 _"inet auto" uses SLAAC (StaticLess Address Auto Configuration), a kind of DHCP for IPv6_
 
-_easier solution might exist https://danielmiessler.com/study/manually-set-ip-linux/_
+_Easier solution might exist: https://danielmiessler.com/study/manually-set-ip-linux/_
